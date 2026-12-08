@@ -1,0 +1,5 @@
+id_encuesta,rut_encuestado,region,edad,intencion_voto,fuente
+101,12.345.678-9,Metropolitana,34.0,Candidato A,Teléfono
+102,15.111.222-3,Valparaíso,45.0,Candidato B,Teléfono
+102,15.111.222-3,Valparaíso,45.0,Candidato B,Teléfono
+103,18.999.888-K,Biobío,,Indeciso,Teléfono

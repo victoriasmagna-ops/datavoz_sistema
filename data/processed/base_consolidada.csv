@@ -1,0 +1,5 @@
+id_encuesta,region,edad,intencion_voto,fuente,id_anonimo,padron_electoral
+101,Metropolitana,34.0,Candidato A,Teléfono,9ac920644f55,5800000
+102,Valparaíso,45.0,Candidato B,Teléfono,9579b2da6af2,1600000
+201,Metropolitana,28.0,Candidato A,Web,62c5b6724f5f,5800000
+203,Valparaíso,62.0,Candidato B,Web,d3114a453c4d,1600000
